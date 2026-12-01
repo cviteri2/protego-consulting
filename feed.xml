@@ -6,7 +6,35 @@
     <atom:link href="https://protego-consulting.com/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Artículos sobre LOPDP, ISO 27001, continuidad del negocio y ciberseguridad en Ecuador.</description>
     <language>es-EC</language>
-    <lastBuildDate>Tue, 24 Nov 2026 09:00:00 -0500</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 09:00:00 -0500</lastBuildDate>
+    <item>
+      <title>Revisión por la dirección: cómo usar el cierre de año para decidir qué riesgos asume su empresa en 2027</title>
+      <link>https://protego-consulting.com/blog/revision-direccion-iso-27001-cierre-de-ano.html</link>
+      <guid isPermaLink="true">https://protego-consulting.com/blog/revision-direccion-iso-27001-cierre-de-ano.html</guid>
+      <pubDate>Tue, 01 Dec 2026 09:00:00 -0500</pubDate>
+      <category>ISO 27001</category>
+      <description>¿Su empresa decide qué riesgos asume en 2027 o simplemente los hereda?
+
+En diciembre muchas organizaciones con ISO 27001 hacen su revisión por la dirección: una hora, indicadores en verde y un acta firmada. Cumple en la forma, pero rara vez sale de ahí una decisión.
+
+La norma pide justamente lo contrario: que la dirección revise riesgos, incidentes y cambios del entorno, y que decida qué mejorar y con qué recursos.
+
+Tres ajustes que cambian el resultado:
+
+Hacerla antes de cerrar el presupuesto, no después.
+
+Llevar tres a cinco riesgos explicados por su impacto en el negocio, en lugar de cuarenta indicadores.
+
+Que cada riesgo salga con una decisión: tratar, transferir, evitar o aceptar, con responsable y fecha.
+
+Un ejemplo frecuente: un proveedor nuevo que accede a datos de clientes entra en operación durante el año y nadie lo evalúa. En una revisión bien preparada, ese riesgo llega a la mesa y la dirección decide de forma consciente qué hacer con él.
+
+En el artículo explico qué exige la cláusula 9.3 y cómo estructurar la sesión, incluso si su empresa no está certificada.
+
+¿Cómo hacen la revisión en su organización? Me interesa leer su experiencia.
+
+#ISO27001 #GestionDeRiesgos #Ciberseguridad #Ecuador #SeguridadDeLaInformacion</description>
+    </item>
     <item>
       <title>Delegado de Protección de Datos: ¿un nombre en el registro o una función que protege a su empresa?</title>
       <link>https://protego-consulting.com/blog/delegado-proteccion-datos-nombre-o-funcion.html</link>

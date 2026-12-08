@@ -6,7 +6,35 @@
     <atom:link href="https://protego-consulting.com/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Artículos sobre LOPDP, ISO 27001, continuidad del negocio y ciberseguridad en Ecuador.</description>
     <language>es-EC</language>
-    <lastBuildDate>Tue, 01 Dec 2026 09:00:00 -0500</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 09:00:00 -0500</lastBuildDate>
+    <item>
+      <title>Cuando el incidente regresa: por qué contener un ataque no es lo mismo que cerrarlo</title>
+      <link>https://protego-consulting.com/blog/incidente-que-regresa-contener-no-es-cerrar.html</link>
+      <guid isPermaLink="true">https://protego-consulting.com/blog/incidente-que-regresa-contener-no-es-cerrar.html</guid>
+      <pubDate>Tue, 08 Dec 2026 09:00:00 -0500</pubDate>
+      <category>Ciberseguridad</category>
+      <description>Contener un ataque no es lo mismo que cerrarlo.
+
+El 4 de diciembre la web de la Asamblea Nacional mostró un mensaje de "HACKED". Un mes antes, la misma institución había informado de otro ataque a su página, ya contenido. No sabemos si hay relación, y no voy a especular.
+
+Pero el patrón lo he visto muchas veces en empresas: el sitio se restaura, el tema sale de la agenda y semanas después vuelve.
+
+Casi siempre por las mismas razones:
+
+Se restauró un respaldo con la misma vulnerabilidad.
+
+Nadie pudo demostrar por dónde entraron, porque no había registros.
+
+El sitio lo administraban tres áreas y un proveedor, y nadie era realmente dueño.
+
+Una pregunta sencilla para su próximo comité: sobre el último incidente que tuvimos, ¿sabemos con evidencia cuál fue la vía de entrada y quién verificó que quedó cerrada?
+
+Si la respuesta es "no sé", el incidente no está cerrado. Está en pausa.
+
+En el artículo comparto cinco preguntas para revisarlo. ¿Cómo cierran ustedes un incidente? Los leo en comentarios.
+
+#Ciberseguridad #ISO27001 #LOPDP #Ecuador #GestionDeIncidentes</description>
+    </item>
     <item>
       <title>Revisión por la dirección: cómo usar el cierre de año para decidir qué riesgos asume su empresa en 2027</title>
       <link>https://protego-consulting.com/blog/revision-direccion-iso-27001-cierre-de-ano.html</link>

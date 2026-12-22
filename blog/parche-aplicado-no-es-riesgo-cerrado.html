@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<!-- generado por scripts/build_blog.py desde content/blog/2026-12-22-parche-aplicado-no-es-riesgo-cerrado.md -->
+<html lang="es-EC">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>El parche está aplicado. ¿Alguien cambió las llaves? La lección de NemesIIS para el cierre de año | Blog Protego Consulting</title>
+<meta name="description" content="NemesIIS afecta a servidores web de Microsoft y el parche no invalida las claves robadas. Qué preguntar a su equipo o proveedor de TI antes del feriado.">
+<link rel="canonical" href="https://protego-consulting.com/blog/parche-aplicado-no-es-riesgo-cerrado.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Protego Consulting">
+<meta property="og:locale" content="es_EC">
+<meta property="og:title" content="El parche está aplicado. ¿Alguien cambió las llaves? La lección de NemesIIS para el cierre de año">
+<meta property="og:description" content="NemesIIS afecta a servidores web de Microsoft y el parche no invalida las claves robadas. Qué preguntar a su equipo o proveedor de TI antes del feriado.">
+<meta property="og:url" content="https://protego-consulting.com/blog/parche-aplicado-no-es-riesgo-cerrado.html">
+<meta property="og:image" content="https://protego-consulting.com/assets/logos/logo-horizontal-color.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "headline": "El parche está aplicado. ¿Alguien cambió las llaves? La lección de NemesIIS para el cierre de año",
+      "description": "NemesIIS afecta a servidores web de Microsoft y el parche no invalida las claves robadas. Qué preguntar a su equipo o proveedor de TI antes del feriado.",
+      "datePublished": "2026-12-22",
+      "dateModified": "2026-12-22",
+      "author": {
+        "@type": "Person",
+        "@id": "https://protego-consulting.com/nosotros.html#cesar-viteri",
+        "name": "César Viteri",
+        "url": "https://protego-consulting.com/nosotros.html",
+        "sameAs": [
+          "https://www.linkedin.com/in/cesarviteri/"
+        ]
+      },
+      "image": "https://protego-consulting.com/assets/logos/logo-horizontal-color.png",
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://protego-consulting.com/#organization",
+        "name": "Protego Consulting",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://protego-consulting.com/assets/logos/logo-horizontal-color.png"
+        }
+      },
+      "mainEntityOfPage": "https://protego-consulting.com/blog/parche-aplicado-no-es-riesgo-cerrado.html",
+      "inLanguage": "es-EC"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://protego-consulting.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://protego-consulting.com/blog.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "El parche está aplicado. ¿Alguien cambió las llaves? La lección de NemesIIS para el cierre de año",
+          "item": "https://protego-consulting.com/blog/parche-aplicado-no-es-riesgo-cerrado.html"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<link rel="icon" type="image/png" href="../assets/logos/favicon-512.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/style.css">
+<!-- Google Analytics (GA4): reemplaza G-XXXXXXXXXX por tu ID de medición -->
+<!--
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-XXXXXXXXXX');
+</script>
+-->
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container">
+    <a href="/" class="brand"><img src="../assets/logos/logo-horizontal-negativo.png" alt="Protego Consulting — ir al inicio" width="1323" height="403"></a>
+    <nav aria-label="Principal">
+      <ul class="nav-links">
+        <li><a href="/">Inicio</a></li>
+        <li><a href="../servicios.html">Servicios</a></li>
+        <li><a href="../nosotros.html">Nosotros</a></li>
+        <li><a href="../blog.html" class="active">Blog</a></li>
+        <li><a href="../contacto.html">Contacto</a></li>
+        <li><a href="https://protego1.pythonanywhere.com/login" target="_blank" rel="noopener">Protego One</a></li>
+        <li><a href="https://protegoiso.pythonanywhere.com/" target="_blank" rel="noopener">Protego ISO</a></li>
+      </ul>
+    </nav>
+    <div class="nav-cta">
+      <a href="../contacto.html#diagnostico" class="btn btn-outline">Agende su diagnóstico</a>
+      <button class="nav-toggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+    </div>
+  </div>
+</header>
+
+<section class="bg-navy blueprint" style="padding-top:3.5rem; padding-bottom:3rem;">
+  <div class="container">
+    <div class="breadcrumb"><a href="/">Inicio</a> / <a href="../blog.html">Blog</a> / Ciberseguridad</div>
+    <span class="eyebrow">Ciberseguridad</span>
+    <h1 style="max-width:26ch;">El parche está aplicado. ¿Alguien cambió las llaves? La lección de NemesIIS para el cierre de año</h1>
+    <p class="lead" style="max-width:65ch;">Imagine que descubre que la cerradura de su oficina tenía un defecto. Llama al cerrajero, la repara y todos vuelven a trabajar. Pero nadie pregunta si, mientras la cerradura fallaba, alguien entró y sacó una copia de las llaves.</p>
+    <div style="margin-top:1.5rem; font-size:.85rem; color:#AFC3D3;">Por <strong style="color:#fff;">César Viteri</strong> · 22 de diciembre de 2026 · 6 min de lectura</div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="legal-content" style="max-width:760px; margin:0 auto;">
+
+      <p>Eso es, en términos de negocio, lo que está pasando con NemesIIS, el nombre con el que se conoce a una falla crítica en servidores web de Microsoft (CVE-2026-142748). Microsoft publicó la corrección el 8 de diciembre de 2026 y la explotación comenzó casi de inmediato: al día siguiente, la agencia de ciberseguridad de Estados Unidos (CISA) ya la había incluido en su catálogo de vulnerabilidades explotadas. El 19 de diciembre, un medio especializado de Chile todavía señalaba estos ataques entre los temas que marcan el cierre de año en la región.</p>
+
+      <p>La noticia técnica es el parche. La noticia para un gerente es otra: aplicar el parche cierra la entrada, pero no deshace lo que alguien haya podido llevarse antes. Y esa diferencia llega justo cuando muchas empresas trabajan con equipos reducidos por las fiestas.</p>
+
+      <h2>Qué ocurre, en términos simples</h2>
+
+      <p>La falla afecta a sitios y aplicaciones que funcionan sobre IIS, el servidor web de Windows, con versiones clásicas de ASP.NET. Es una tecnología habitual en portales de clientes, intranets y sistemas internos con varios años de uso. Permite que un atacante ejecute código en el servidor desde internet, sin usuario ni contraseña. Dos días después del primer parche, Microsoft publicó otra actualización de emergencia para una segunda falla de IIS, también explotada.</p>
+
+      <p>Lo particular es qué buscan los atacantes una vez dentro. Los análisis publicados describen intentos de obtener las <strong>claves de máquina</strong>: los códigos que el servidor usa para reconocer como legítimas las sesiones y los datos que recibe. Quien las tiene puede fabricar credenciales que el servidor aceptará como propias. La actualización no cambia esas claves.</p>
+
+      <p>Por eso Microsoft recomienda investigar los servidores que estuvieron expuestos sin parche y reemplazar las claves si se sospecha un compromiso. También se han documentado casos de ransomware posteriores a este tipo de intrusión.</p>
+
+      <p>No todas las empresas usan esta tecnología, y tenerla no significa haber sido atacado. Significa que hay una pregunta pendiente que conviene responder con evidencia.</p>
+
+      <h2>"Ya parchamos" responde solo una de tres preguntas</h2>
+
+      <p>Cuando aparece una falla crítica, el comité suele recibir un mensaje breve: "ya está parchado". Es una buena noticia, pero incompleta. Hay tres preguntas distintas:</p>
+
+      <ol>
+        <li><strong>¿Está cerrada la entrada?</strong> Es lo que resuelve la actualización, siempre que se haya instalado en todos los servidores y se hayan reiniciado.</li>
+        <li><strong>¿Entró alguien antes de cerrarla?</strong> Se responde revisando registros y buscando archivos, cuentas o tareas que nadie reconoce.</li>
+        <li><strong>¿Lo que pudo llevarse todavía sirve?</strong> Claves, contraseñas de bases de datos y credenciales de servicio siguen siendo válidas hasta que alguien las cambia.</li>
+      </ol>
+
+      <p>La mayoría de las organizaciones tiene un proceso razonable para la primera. Pocas tienen un responsable para la segunda y la tercera.</p>
+
+      <h2>Un ejemplo concreto</h2>
+
+      <p>Piense en una cooperativa de ahorro con un portal de socios desarrollado hace ocho años y administrado por un proveedor. El proveedor instala la actualización el 14 de diciembre y envía un correo confirmándolo. Para la cooperativa, el tema está cerrado.</p>
+
+      <p>Pero el portal estuvo expuesto varios días mientras la falla ya se explotaba. Nadie revisó los registros de ese periodo. Las claves del servidor son las mismas desde que se instaló, y la contraseña de la base de datos de socios está guardada en un archivo de configuración de ese mismo equipo.</p>
+
+      <p>Quizá no pasó nada. El punto es que la cooperativa no lo sabe, y tampoco sabe que no lo sabe. El correo del proveedor respondió una pregunta y dejó dos abiertas.</p>
+
+      <p>La situación sería igual en una clínica con un portal de resultados, un retailer con un sistema de pedidos o una entidad pública con trámites en línea.</p>
+
+      <h2>Qué pedir esta semana</h2>
+
+      <p>No necesita dominar el detalle técnico para dirigir esta conversación. Pida a su equipo o a su proveedor respuestas por escrito a estos puntos:</p>
+
+      <ul>
+        <li><strong>Inventario:</strong> ¿tenemos servidores con IIS y ASP.NET clásico, propios o administrados por terceros? ¿Cuáles son visibles desde internet?</li>
+        <li><strong>Corrección:</strong> ¿se instalaron las dos actualizaciones de diciembre y se reinició cada servidor? ¿En qué fecha?</li>
+        <li><strong>Ventana de exposición:</strong> ¿cuántos días pasaron entre la publicación del parche y su instalación?</li>
+        <li><strong>Revisión:</strong> ¿se buscaron señales de intrusión en ese periodo? ¿Qué se revisó y quién lo hizo?</li>
+        <li><strong>Llaves:</strong> ¿se reemplazaron las claves de máquina, las contraseñas y las credenciales guardadas en los servidores que estuvieron expuestos?</li>
+        <li><strong>Sistemas sin soporte:</strong> si hay versiones antiguas de Windows Server para las que no existe corrección, ¿cuál es el plan para aislarlas o retirarlas?</li>
+      </ul>
+
+      <p>Un detalle importante: el orden importa. Si hay indicios de intrusión, primero se conserva la evidencia y se elimina el acceso del atacante, y luego se cambian las claves. Cambiarlas con el intruso todavía dentro sirve de poco. Y restaurar un respaldo anterior puede devolver las claves antiguas.</p>
+
+      <h2>El feriado también es parte del riesgo</h2>
+
+      <p>Entre Navidad y Año Nuevo se reduce el personal, se postergan reinicios y los proveedores atienden con turnos limitados. Conviene dejar resueltas tres cosas antes de salir: quién recibe las alertas, quién tiene autoridad para desconectar un sistema sin esperar aprobación y cómo se contacta al proveedor fuera de horario. Una hoja con nombres y teléfonos, probada con una llamada, vale más que un procedimiento extenso que nadie abrirá el 31 de diciembre.</p>
+
+      <h2>Dónde encajan ISO 27001 y la LOPDP</h2>
+
+      <p>ISO 27001 ya contempla estas piezas: gestión de vulnerabilidades técnicas, gestión de claves, control de proveedores y respuesta a incidentes. El valor está en conectarlas, para que una falla crítica active las tres preguntas y no solo la instalación del parche.</p>
+
+      <p>Si la revisión confirma que hubo acceso a datos personales, entra en juego la LOPDP. La norma técnica de la SPDP sobre vulneraciones fija plazos cortos: cinco días para que el responsable notifique a la Superintendencia de Protección de Datos Personales y dos días para que el encargado avise al responsable. Revise hoy si el contrato con su proveedor de TI refleja esa obligación, porque sin ese aviso su empresa se enterará tarde.</p>
+
+      <h2>Cierre: cerrar la puerta y cambiar las llaves</h2>
+
+      <p>La próxima falla crítica tendrá otro nombre. Lo que permanece es el hábito de preguntar no solo si se corrigió, sino qué pudo pasar antes y qué sigue siendo válido después. Eso es resiliencia: poder responder con evidencia y decidir con calma.</p>
+
+      <p>Si quiere saber cómo responde hoy su empresa ante una vulnerabilidad crítica, solicite el <a href="../contacto.html">diagnóstico gratuito de Protego Consulting</a> o <a href="https://wa.me/593993355226" target="_blank" rel="noopener">escríbanos por WhatsApp</a>. Le diremos con claridad qué está resuelto, qué falta y por dónde empezar.</p>
+
+      <p><strong>Fuentes:</strong> Microsoft, <a href="https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/" target="_blank" rel="noopener">guía sobre las vulnerabilidades críticas de ASP.NET e IIS</a>, 11 de diciembre de 2026; Sophos, <a href="https://www.sophos.com/en-us/blog/nemesiis-leads-to-multiple-strains-of-ransomware" target="_blank" rel="noopener">análisis de casos de ransomware vinculados a NemesIIS</a>, diciembre de 2026; Cloud Security Alliance, <a href="https://labs.cloudsecurityalliance.org/research/csa-research-note-nemesiis-machine-key-persistence-20261214/" target="_blank" rel="noopener">nota sobre el robo de claves de máquina</a>, 14 de diciembre de 2026; Revista Seguridad, <a href="https://revistaseguridad.cl/2026/12/19/cierre-de-ano-en-alerta-maxima-explotacion-de-servidores-windows-iis-brechas-en-el-estado-y-el-asedio-del-ransomware-marcan-la-agenda-en-chile-y-la-region/" target="_blank" rel="noopener">panorama de cierre de año en Chile y la región</a>, 19 de diciembre de 2026; SPDP, <a href="https://spdp.gob.ec/wp-content/uploads/2026/10/SPDP-SPD-2026-0040-r.pdf" target="_blank" rel="noopener">Resolución SPDP-SPD-2026-0040-R</a>. El ejemplo de la cooperativa es ilustrativo.</p>
+
+    </div>
+  </div>
+</section>
+
+<!-- ARTÍCULOS RELACIONADOS -->
+<section style="padding-top:0;">
+  <div class="container">
+    <div class="section-head center">
+      <h2>Artículos relacionados</h2>
+    </div>
+    <div class="grid-3">
+      <a href="incidente-que-regresa-contener-no-es-cerrar.html" class="card post-card" style="text-decoration:none; color:inherit;">
+        <span class="tag">Ciberseguridad</span>
+        <h3>Cuando el incidente regresa: por qué contener un ataque no es lo mismo que cerrarlo</h3>
+        <time class="post-date" datetime="2026-12-08">8 dic 2026</time>
+      </a>
+      <a href="ley-ciberseguridad-reglamentos-que-preparar.html" class="card post-card" style="text-decoration:none; color:inherit;">
+        <span class="tag">Ciberseguridad</span>
+        <h3>Ley de Ciberseguridad: vence el plazo de los reglamentos. Lo que su empresa puede preparar sin esperarlos</h3>
+        <time class="post-date" datetime="2026-11-17">17 nov 2026</time>
+      </a>
+      <a href="alguien-dice-que-filtro-sus-datos-como-verificar.html" class="card post-card" style="text-decoration:none; color:inherit;">
+        <span class="tag">Ciberseguridad</span>
+        <h3>Alguien afirma que filtró sus datos: cómo verificar la amenaza antes de reaccionar</h3>
+        <time class="post-date" datetime="2026-11-10">10 nov 2026</time>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="bg-mist">
+  <div class="container">
+    <div class="cta-panel bg-navy blueprint">
+      <span class="eyebrow" style="justify-content:center;">Su próximo paso</span>
+      <h2>Convierta el cumplimiento en resiliencia</h2>
+      <p class="lead" style="max-width:56ch; margin:0 auto;">Conversemos sobre la situación de su organización y definamos con evidencia qué priorizar primero.</p>
+      <div class="btn-row">
+        <a href="../contacto.html#diagnostico" class="btn btn-gold">Agende su diagnóstico gratuito</a>
+        <a href="../blog.html" class="btn btn-outline">Volver al blog</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer bg-navy">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <img src="../assets/logos/logo-horizontal-negativo.png" alt="Logotipo de Protego Consulting" width="1323" height="403" loading="lazy" style="height:32px; width:auto; margin-bottom:1rem;">
+        <p>Ciberseguridad y protección de datos para empresas que no pueden detenerse.</p>
+        <div class="social-row">
+          <a href="https://www.linkedin.com/in/cesarviteri/" aria-label="LinkedIn de César Viteri" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5C4.98 5 3.88 6 2.5 6S0 5 0 3.5 1.12 1 2.5 1s2.48 1 2.48 2.5zM0 8h5v16H0V8zm7.5 0h4.8v2.2h.07c.67-1.2 2.3-2.5 4.73-2.5 5.06 0 6 3.3 6 7.7V24h-5v-7.8c0-1.9 0-4.3-2.6-4.3-2.6 0-3 2-3 4.1V24h-5V8z"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <h4>Navegación</h4>
+        <ul>
+          <li><a href="/">Inicio</a></li>
+          <li><a href="../servicios.html">Servicios</a></li>
+          <li><a href="../nosotros.html">Nosotros</a></li>
+          <li><a href="../blog.html">Blog</a></li>
+          <li><a href="../contacto.html">Contacto</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Servicios</h4>
+        <ul>
+          <li><a href="../servicios/implementacion-iso-27001-ecuador.html">Implementación ISO 27001</a></li>
+          <li><a href="../servicios/dpo-externo-ecuador.html">DPO externo (DPOaaS)</a></li>
+          <li><a href="../servicios/consultoria-lopdp-ecuador.html">Consultoría LOPDP</a></li>
+          <li><a href="../servicios.html#continuidad">Continuidad del negocio</a></li>
+          <li><a href="../servicios.html#riesgos">Gestión de riesgos</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contacto</h4>
+        <ul>
+          <li><a href="mailto:info@protego-consulting.com">info@protego-consulting.com</a></li>
+          <li><a href="tel:+593993355226">+593 99 335 5226</a></li>
+          <li>Guayaquil, Ecuador</li>
+          <li>Lun–Vie · 8:00–17:00</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Legal</h4>
+        <ul>
+          <li><a href="../privacidad.html">Política de Privacidad</a></li>
+          <li><a href="../terminos.html">Términos y Condiciones</a></li>
+          <li><a href="../cookies.html">Política de Cookies</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span data-year>2026</span> Protego Consulting. Todos los derechos reservados.</span>
+    </div>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/593993355226" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp">
+  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.7-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.6-2.1-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.1-.1.2-.3.3-.4.1-.2 0-.4 0-.5-.1-.1-.7-1.6-.9-2.2-.2-.5-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1.1 2.8 1.2 3c.1.2 2.2 3.4 5.4 4.7.8.3 1.3.5 1.8.6.8.2 1.4.2 2 .1.6-.1 1.7-.7 2-1.4.2-.7.2-1.2.1-1.4-.1-.1-.3-.2-.6-.3z"/><path d="M12 2C6.5 2 2 6.5 2 12c0 1.9.5 3.6 1.4 5.2L2 22l4.9-1.3C8.4 21.6 10.2 22 12 22c5.5 0 10-4.5 10-10S17.5 2 12 2zm0 18.2c-1.6 0-3.2-.4-4.5-1.2l-.3-.2-3 .8.8-2.9-.2-.3C4 15 3.6 13.5 3.6 12c0-4.6 3.8-8.4 8.4-8.4s8.4 3.8 8.4 8.4-3.8 8.2-8.4 8.2z"/></svg>
+</a>
+
+<div class="cookie-banner" role="dialog" aria-live="polite" aria-label="Aviso de cookies">
+  <p>Usamos cookies propias y de terceros para mejorar su experiencia en este sitio y analizar su uso. Puede conocer más en nuestra <a href="../cookies.html">Política de Cookies</a>.</p>
+  <div class="cookie-actions">
+    <button type="button" class="btn btn-outline" data-cookie-reject>Solo esenciales</button>
+    <button type="button" class="btn btn-gold" data-cookie-accept>Aceptar todas</button>
+  </div>
+</div>
+
+<script src="../js/main.js"></script>
+</body>
+</html>

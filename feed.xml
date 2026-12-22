@@ -6,7 +6,37 @@
     <atom:link href="https://protego-consulting.com/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Artículos sobre LOPDP, ISO 27001, continuidad del negocio y ciberseguridad en Ecuador.</description>
     <language>es-EC</language>
-    <lastBuildDate>Tue, 15 Dec 2026 09:00:00 -0500</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 09:00:00 -0500</lastBuildDate>
+    <item>
+      <title>El parche está aplicado. ¿Alguien cambió las llaves? La lección de NemesIIS para el cierre de año</title>
+      <link>https://protego-consulting.com/blog/parche-aplicado-no-es-riesgo-cerrado.html</link>
+      <guid isPermaLink="true">https://protego-consulting.com/blog/parche-aplicado-no-es-riesgo-cerrado.html</guid>
+      <pubDate>Tue, 22 Dec 2026 09:00:00 -0500</pubDate>
+      <category>Ciberseguridad</category>
+      <description>"Ya está parchado" responde solo una de las tres preguntas que importan.
+
+Este mes se conoció NemesIIS, una falla crítica en servidores web de Microsoft. La corrección salió el 8 de diciembre, y los ataques empezaron casi de inmediato.
+
+Lo que me interesa como consultor no es el parche. Es lo que el parche no hace: no cambia las claves que alguien pudo haber copiado antes.
+
+Es como reparar la cerradura de la oficina sin preguntar si hay copias de la llave circulando.
+
+Por eso sugiero pedir tres respuestas por escrito al equipo o al proveedor de TI:
+
+¿Está cerrada la entrada en todos los servidores?
+
+¿Alguien revisó si hubo accesos antes de cerrarla?
+
+¿Se cambiaron las claves y contraseñas que estaban en esos equipos?
+
+Piense en un portal de clientes administrado por un tercero. El correo que dice "actualización instalada" resuelve la primera pregunta. Las otras dos suelen quedarse sin dueño.
+
+Y con el feriado encima, vale la pena dejar claro quién decide si hay que desconectar un sistema.
+
+En el artículo comparto la lista completa de puntos para revisar. ¿Cómo lo manejan en su empresa? Los leo en comentarios.
+
+#Ciberseguridad #ISO27001 #LOPDP #GestionDeRiesgos #Ecuador</description>
+    </item>
     <item>
       <title>Nueva norma de datos de salud: qué cambia para clínicas, laboratorios y aseguradoras</title>
       <link>https://protego-consulting.com/blog/norma-datos-salud-spdp-que-cambia.html</link>

@@ -8,7 +8,7 @@
 
 Imagine que descubre que la cerradura de su oficina tenía un defecto. Llama al cerrajero, la repara y todos vuelven a trabajar. Pero nadie pregunta si, mientras la cerradura fallaba, alguien entró y sacó una copia de las llaves.
 
-Eso es, en términos de negocio, lo que está pasando con NemesIIS, el nombre con el que se conoce a una falla crítica en servidores web de Microsoft (CVE-2026-142748). Microsoft publicó la corrección el 8 de diciembre de 2026 y la explotación comenzó casi de inmediato: al día siguiente, la agencia de ciberseguridad de Estados Unidos (CISA) ya la había incluido en su catálogo de vulnerabilidades explotadas. El 19 de diciembre, un medio especializado de Chile todavía los señalaba entre los temas que marcan el cierre de año en la región.
+Eso es, en términos de negocio, lo que está pasando con NemesIIS, el nombre con el que se conoce a una falla crítica en servidores web de Microsoft (CVE-2026-142748). Microsoft publicó la corrección el 8 de diciembre de 2026 y la explotación comenzó casi de inmediato: al día siguiente, la agencia de ciberseguridad de Estados Unidos (CISA) ya la había incluido en su catálogo de vulnerabilidades explotadas. El 19 de diciembre, un medio especializado de Chile todavía señalaba estos ataques entre los temas que marcan el cierre de año en la región.
 
 La noticia técnica es el parche. La noticia para un gerente es otra: aplicar el parche cierra la entrada, pero no deshace lo que alguien haya podido llevarse antes. Y esa diferencia llega justo cuando muchas empresas trabajan con equipos reducidos por las fiestas.
 
